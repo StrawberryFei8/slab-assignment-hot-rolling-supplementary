@@ -6,7 +6,7 @@ This repository hosts the supplementary material for the paper submitted to *IEE
 
 ## Contents
 
-- **[SM.pdf](SM.pdf)** — Supplementary material (5 pages), including:
+- **[Supplementary_Material.pdf](Supplementary_Material.pdf)** — Supplementary material (5 pages), including:
   - Worst-case characterization of the robust assignment benefit
   - Properties of the symmetry-guided local search
   - Data settings for randomly generated instances
